@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChatGPT App Workflow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <!-- Header -->
+        <header>
+            <h1>ChatGPT App</h1>
+            <p class="subtitle">Interactive Workflow Prototype</p>
+        </header>
+
+        <!-- 1. LOGIN PAGE (Default Home) -->
+        <section id="login" class="page">
+            <div class="card">
+                <h2>Login the App</h2>
+                <p>App workflow start panna keezha irukka button ah click pannunga.</p>
+                <a href="#home" class="btn primary">Login to ChatGPT</a>
+            </div>
+        </section>
+
+        <!-- 2. MAIN HOME PAGE -->
+        <section id="home" class="page">
+            <h2>Home Menu</h2>
+            <div class="grid">
+                <a href="#images" class="menu-btn">Images</a>
+                <a href="#library" class="menu-btn">Library</a>
+                <a href="#projects" class="menu-btn">Projects</a>
+                <a href="#remote" class="menu-btn">Remote</a>
+                <a href="#scheduled" class="menu-btn">Scheduled</a>
+                <a href="#plugins" class="menu-btn">Plugins</a>
+                <a href="#chatbox" class="menu-btn highlight">Chat Box</a>
+                <a href="#search" class="menu-btn">Search Chat Box</a>
+                <a href="#temporary" class="menu-btn">Temporary Chat</a>
+            </div>
+            <a href="#login" class="btn back-btn">← Logout / Back to Login</a>
+        </section>
+
+        <!-- 3. IMAGES -->
+        <section id="images" class="page">
+            <div class="card">
+                <h2>Images</h2>
+                <div class="sub-list">
+                    <a href="#create-image" class="sub-btn">Create an Image</a>
+                    <a href="#my-images" class="sub-btn">My Images</a>
+                </div>
+                <a href="#home" class="btn back-btn">← Back to Home</a>
+            </div>
+        </section>
+
+        <section id="create-image" class="page">
+            <div class="card">
+                <h2>Create an Image</h2>
+                <input type="text" placeholder="Describe the image you want to create..." class="input-box">
+                <a href="#my-images" class="btn primary">Generate</a>
+                <a href="#images" class="btn back-btn">← Back to Images</a>
+                <a href="#home" class="btn home-link">🏠 Home</a>
+            </div>
+        </section>
+
+        <section id="my-images" class="page">
+            <div class="card">
+                <h2>My Images</h2>
+                <p>Neenga create panna images inga kaattum.</p>
+                <a href="#images" class="btn back-btn">← Back to Images</a>
+                <a href="#home" class="btn home-link">🏠 Home</a>
+            </div>
+        </section>
+
+        <!-- 4. LIBRARY -->
+        <section id="library" class="page">
+            <div class="card">
+                <h2>Library</h2>
+                <div class="sub-list">
+                    <span class="pill">Suggested</span>
+                    <span class="pill">Favorites</span>
+                    <span class="pill">Folders</span>
+                    <span class="pill">Images</span>
+                    <span class="pill">All</span>
+                </div>
+                <a href="#home" class="btn back-btn">← Back to Home</a>
+            </div>
+        </section>
+
+        <!-- 5. PROJECTS -->
+        <section id="projects" class="page">
+            <div class="card">
+                <h2>Projects</h2>
+                <div class="sub-list">
+                    <span class="pill">Created by you</span>
+                    <span class="pill">Shared with you</span>
+                </div>
+                <a href="#home" class="btn back-btn">← Back to Home</a>
+            </div>
+        </section>
+
+        <!-- 6. REMOTE -->
+        <section id="remote" class="page">
+            <div class="card">
+                <h2>Remote</h2>
+                <div class="sub-list">
+                    <span class="pill">I'm signed in on desktop</span>
+                    <span class="pill">E-mail me a download link</span>
+                </div>
+                <a href="#home" class="btn back-btn">← Back to Home</a>
+            </div>
+        </section>
+
+        <!-- 7. SCHEDULED & PLUGINS -->
+        <section id="scheduled" class="page">
+            <div class="card">
+                <h2>Scheduled</h2>
+                <p>Unga scheduled tasks ellam inga manage pannalam.</p>
+                <a href="#home" class="btn back-btn">← Back to Home</a>
+            </div>
+        </section>
+
+        <section id="plugins" class="page">
+            <div class="card">
+                <h2>Plugins</h2>
+                <p>Extra features and plugins inga enable pannalam.</p>
+                <a href="#home" class="btn back-btn">← Back to Home</a>
+            </div>
+        </section>
+
+        <!-- 8. CHAT BOX -->
+        <section id="chatbox" class="page">
+            <div class="card">
+                <h2>Chat Box</h2>
+                <div class="chat-area">
+                    <p class="bot-msg">Hello! Enna help venum?</p>
+                </div>
+                <div class="input-row">
+                    <input type="text" placeholder="Type a message..." class="input-box">
+                </div>
+                <div class="action-row">
+                    <a href="#send-option" class="btn primary">Send Option</a>
+                    <a href="#micro-speech" class="btn secondary">🎤 Micro Speech</a>
+                </div>
+                <a href="#home" class="btn back-btn">← Back to Home</a>
+            </div>
+        </section>
+
+        <section id="send-option" class="page">
+            <div class="card">
+                <h2>Send Option</h2>
+                <p>Message send aayiduchu!</p>
+                <a href="#chatbox" class="btn back-btn">← Back to Chat Box</a>
+                <a href="#home" class="btn home-link">🏠 Home</a>
+            </div>
+        </section>
+
+        <section id="micro-speech" class="page">
+            <div class="card">
+                <h2>Micro Speech</h2>
+                <p>🎤 Listening... Unga voice ah record pannittu iruku.</p>
+                <a href="#chatbox" class="btn back-btn">← Back to Chat Box</a>
+                <a href="#home" class="btn home-link">🏠 Home</a>
+            </div>
+        </section>
+
+        <!-- 9. SEARCH CHAT BOX & ACTIONS -->
+        <section id="search" class="page">
+            <div class="card">
+                <h2>Search Chat Box</h2>
+                <input type="text" placeholder="Search previous chats..." class="input-box">
+                <div class="sub-list">
+                    <a href="#edit" class="sub-btn">Edit</a>
+                    <a href="#copy" class="sub-btn">Copy</a>
+                    <a href="#delete" class="sub-btn danger">Delete</a>
+                </div>
+                <a href="#home" class="btn back-btn">← Back to Home</a>
+            </div>
+        </section>
+
+        <section id="edit" class="page">
+            <div class="card">
+                <h2>Edit</h2>
+                <p>Selected chat ah edit pannalam.</p>
+                <a href="#search" class="btn back-btn">← Back to Search</a>
+                <a href="#home" class="btn home-link">🏠 Home</a>
+            </div>
+        </section>
+
+        <section id="copy" class="page">
+            <div class="card">
+                <h2>Copy</h2>
+                <p>Text clipboard-ku copy aayiduchu!</p>
+                <a href="#search" class="btn back-btn">← Back to Search</a>
+                <a href="#home" class="btn home-link">🏠 Home</a>
+            </div>
+        </section>
+
+        <section id="delete" class="page">
+            <div class="card">
+                <h2>Delete</h2>
+                <p>Selected chat delete aayiduchu.</p>
+                <a href="#search" class="btn back-btn">← Back to Search</a>
+                <a href="#home" class="btn home-link">🏠 Home</a>
+            </div>
+        </section>
+
+        <!-- 10. TEMPORARY CHAT -->
+        <section id="temporary" class="page">
+            <div class="card">
+                <h2>Temporary Chat</h2>
+                <p>Indha chat history-la save aagadhu.</p>
+                <input type="text" placeholder="Ask something temporarily..." class="input-box">
+                <a href="#home" class="btn back-btn">← Back to Home</a>
+            </div>
+        </section>
+
+    </div>
+
+</body>
+</html>
